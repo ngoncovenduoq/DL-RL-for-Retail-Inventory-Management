@@ -86,10 +86,3 @@ Possible improvements include:
 - Testing different RL algorithms
 - Real-time inventory decision support
 
-## Author
-
-GitHub: [@ngoncovenduoq](https://github.com/ngoncovenduoq)
-
----
-
-If you find this project useful, consider giving it a ⭐.
